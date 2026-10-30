@@ -1,0 +1,3 @@
+# kubeconfig gerado pelo kind (contém credenciais)
+cluster-kind/config
+.vagrant/
